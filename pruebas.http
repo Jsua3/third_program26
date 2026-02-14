@@ -1,0 +1,22 @@
+### 1. Crear un Usuario (El jefe)
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nombre": "Ingeniero Software",
+  "email": "admin@empresa.com",
+  "rol": "admin"
+}
+
+### 2. Ver que se guardó
+GET http://localhost:3000/usuarios
+
+### 3. Crear una Tarea para ese usuario (Asegúrate que el ID del usuario sea 1)
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Terminar el backend NestJS",
+  "descripcion": "Finalizar la configuración de TypeORM y probar endpoints",
+  "usuario": 1
+}
